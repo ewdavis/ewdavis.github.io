@@ -1,52 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F7F4">
   <title>Symbiotic Arc</title>
-  <meta name="description" content="Symbiotic Arc is a cognitive science and machine intelligence research laboratory.">
-  <link rel="icon" type="image/png" href="ArcLogo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta name="description" content="Symbiotic Arc is a cognitive science and machine intelligence research laboratory in Washington, DC. We design human-centered AI architectures.">
+  <link rel="icon" type="image/svg+xml" href="images/sa-symbol-light.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="ArcLogo.png" alt="Symbiotic Arc">
-        <span>Symbiotic Arc</span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html">
+      <img src="images/sa-short-light.svg" alt="Symbiotic Arc" width="945" height="285">
+    </a>
+    <nav aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="https://symbioticarc.substack.com">Essays <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <a href="studio.html">Studio</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
-  <div class="page page-narrow">
-    <div class="hero">
-      <img src="ArcLogo.png" alt="Symbiotic Arc" class="logo">
-      <div class="company-name">Symbiotic Arc</div>
-      <div class="legal-name">Symbiotic Architectures LLC</div>
-      <div class="divider"></div>
-      <p class="description">
-        A cognitive science and machine intelligence research laboratory. We study how minds work, build systems grounded in that science, and partner with organizations solving hard problems in autonomy, perception, and human-machine collaboration.
-      </p>
-      <div class="founder">
-        <div class="founder-name">Eric W. Davis, Ph.D.</div>
-        <div class="founder-title">Founder and Principal</div>
+  <main id="main">
+    <section class="cover" aria-labelledby="title">
+      <div>
+        <h1 id="title">Human-centered<br> AI architectures</h1>
+        <p>We help teams decide what their AI systems should remember, where they should run and who can review their decisions.</p>
+        <div class="actions">
+          <a class="button" href="mailto:eric@symbioticarc.com">Discuss a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+          <a href="research.html">Our research <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+        </div>
       </div>
-      <div class="contact">
-        <a href="mailto:eric@symbioticarc.com">eric@symbioticarc.com</a>
-      </div>
-    </div>
-  </div>
+      <img class="trajectory" src="images/lorenz-light.svg" width="1200" height="840"
+           alt="A Lorenz trajectory loops around two centers, forming blue and orange wings.">
+    </section>
+  </main>
 
   <footer>
-    &copy; 2026 Symbiotic Architectures LLC &middot; <a href="mailto:eric@symbioticarc.com">Contact</a>
+    <small>© 2026 Symbiotic Architectures LLC</small>
+    <nav class="socials" aria-label="Social links">
+      <a href="https://symbioticarc.substack.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 1h18v2H3zm0 4h18v2H3zm0 4h18v14l-9-5-9 5z"/></svg>
+        Substack
+      </a>
+      <a href="https://www.linkedin.com/in/eric-davis-symbioticarc/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.2 9h3.3v10.6H4.2ZM5.85 3.8a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM10 9v10.6h3.3v-5.3c0-1.5.3-2.7 2-2.7s1.8 1.4 1.8 2.8v5.2h3.3v-5.9c0-2.9-.6-5-4-5-1.6 0-2.6.8-3.1 1.7V9Z"/></svg>
+        LinkedIn
+      </a>
+    </nav>
+    <a href="mailto:eric@symbioticarc.com">eric@symbioticarc.com <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
   </footer>
 </body>
 </html>

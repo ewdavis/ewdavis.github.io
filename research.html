@@ -1,114 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Research — Symbiotic Arc</title>
-  <meta name="description" content="Research areas at Symbiotic Arc: assistive technology, applied robotics, sensor intelligence, affective computing, and geometric cognition.">
-  <link rel="icon" type="image/png" href="ArcLogo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F7F4">
+  <title>Research | Symbiotic Arc</title>
+  <meta name="description" content="Research at Symbiotic Arc spans assistive technology, applied robotics, sensor intelligence, affective computing and geometric cognition.">
+  <link rel="icon" type="image/svg+xml" href="images/sa-symbol-light.svg">
   <link rel="stylesheet" href="style.css">
+  <script defer src="research.js"></script>
 </head>
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="ArcLogo.png" alt="Symbiotic Arc">
-        <span>Symbiotic Arc</span>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html">
+      <img src="images/sa-short-light.svg" alt="Symbiotic Arc" width="945" height="285">
+    </a>
+    <nav aria-label="Main">
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="https://symbioticarc.substack.com">Essays <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <a href="studio.html">Studio</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="intro">
+      <h1>Research</h1>
+      <p>We study how machines sense their surroundings, represent what they learn and work with people. Our research spans the mathematics of cognition, the design of sensors and the robots that use them.</p>
+    </header>
+
+    <section class="study">
+      <div>
+        <p class="label">01 / Impact</p>
+        <h2>Assistive technology</h2>
+        <p>How can a sensor detect movement in a home while keeping the data there? We develop sensors and algorithms for home robots and wearables that process observations locally. Our research focuses on independent living and privacy in homes and care facilities.</p>
+      </div>
+      <a class="figure" href="images/radar-dashboard.jpg" aria-label="View full image. Millimeter-wave radar tracks a stationary target and an approaching target.">
+        <img src="images/radar-dashboard.jpg" width="1179" height="1319" alt="Millimeter-wave radar tracks a stationary target and an approaching target.">
       </a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="research.html" class="active">Research</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul>
-    </div>
-  </nav>
+    </section>
 
-  <div class="page">
-    <h1>Research</h1>
-    <p class="description">
-      Our research focuses on new foundations for machine intelligence and spans cognitive architectures, perception, and human-machine interaction.
-    </p>
+    <section class="study">
+      <div>
+        <p class="label">02 / Engineering</p>
+        <h2>Applied robotics and local manufacturing</h2>
+        <p>We design robotic systems that teams can build with desktop 3D printers, readily available components and open hardware. An active vision gimbal, for example, lets us study how a robot moves a sensor to gather information.</p>
+      </div>
+      <a class="figure" href="images/eye-gimbal-cad.png" aria-label="View full image. CAD model of an active vision gimbal designed for desktop fabrication.">
+        <img src="images/eye-gimbal-cad.png" width="1126" height="1340" alt="CAD model of an active vision gimbal designed for desktop fabrication." loading="lazy">
+      </a>
+    </section>
 
-    <!-- Impact -->
-    <div class="research-area">
-      <div class="research-image">
-        <img src="images/radar-dashboard.jpg" alt="Millimeter-wave radar presence detection display">
+    <section class="study">
+      <div>
+        <p class="label">03 / Engineering</p>
+        <h2>Sensor intelligence</h2>
+        <p>A spike in a single reading could come from electrical noise or a real change in the room. We combine signals from low-cost sensors to help machines distinguish between the two.</p>
       </div>
-      <div class="research-text">
-        <h3>Impact</h3>
-        <h2>Assistive Technology</h2>
-        <p>
-          Symbiotic Arc believes in a future where machine intelligence is local, sovereign, and protects the privacy of its human partners. Our research enables privacy-preserving monitoring for homes, care facilities, and independent living. We develop novel sensors and algorithms for home robotics systems and wearables whose data never leaves your home.
-        </p>
-      </div>
-    </div>
+      <a class="figure" href="images/sensor-dashboard.png" aria-label="View full image. Environmental sensor readings including temperature, humidity and particulate matter.">
+        <img src="images/sensor-dashboard.png" width="1269" height="897" alt="Environmental sensor readings including temperature, humidity and particulate matter." loading="lazy">
+      </a>
+    </section>
 
-    <!-- Engineering -->
-    <div class="research-area">
-      <div class="research-image">
-        <img src="images/eye-gimbal-cad.png" alt="Active vision gimbal, designed for desktop 3D printing">
+    <section class="study">
+      <div>
+        <p class="label">04 / Science</p>
+        <h2>Affective computing</h2>
+        <p>We study how a machine might adapt to the person working with it. Our models learn from voice, language and physiological signals to estimate changes in emotional state over time. We explore how those estimates can guide which information a system presents and when.</p>
       </div>
-      <div class="research-text">
-        <h3>Engineering</h3>
-        <h2>Applied Robotics and Local Manufacturing</h2>
-        <p>
-          Symbiotic Arc is developing a new class of bespoke robotic systems designed for desktop fabrication. We build sensing and actuation platforms using commodity components, 3D printing, and open hardware.
-        </p>
-      </div>
-    </div>
+      <a class="figure" href="images/vad-dashboard.jpg" aria-label="View full image. Estimated emotional states plotted by valence, arousal and dominance.">
+        <img src="images/vad-dashboard.jpg" width="1138" height="622" alt="Estimated emotional states plotted by valence, arousal and dominance." loading="lazy">
+      </a>
+    </section>
 
-    <div class="research-area">
-      <div class="research-image">
-        <img src="images/sensor-dashboard.png" alt="Multi-modal environmental sensor array dashboard">
+    <section class="study">
+      <div>
+        <p class="label">05 / Theory</p>
+        <h2>Geometric cognition</h2>
+        <p>What does a machine learn to treat as similar? We use manifold analysis, category theory and spectral decomposition to study how cognitive architectures organize information. These methods help us inspect and verify a system’s internal representations.</p>
       </div>
-      <div class="research-text">
-        <h3>Engineering</h3>
-        <h2>Sensor Intelligence</h2>
-        <p>
-          Intelligence isn't just about language.  We are developing multi-modal environmental sensing and machine perception that fuses data from diverse sources into coherent environmental awareness.  Low-cost sensors can produce rich signals. Our architectures extract actionable information from noisy, complex environments at low cost.
-        </p>
-      </div>
-    </div>
+      <a class="figure" href="images/dmn-topology.jpg" aria-label="View full image. Topological analysis of a cognitive state space.">
+        <img src="images/dmn-topology.jpg" width="1138" height="895" alt="Topological analysis of a cognitive state space." loading="lazy">
+      </a>
+    </section>
+  </main>
 
-    <!-- Science -->
-    <div class="research-area">
-      <div class="research-image">
-        <img src="images/vad-dashboard.jpg" alt="Real-time valence-arousal-dominance emotional state estimation">
-      </div>
-      <div class="research-text">
-        <h3>Science</h3>
-        <h2>Affective Computing</h2>
-        <p>
-            Emotional intelligence is as important, if not more so, than cognitive intelligence.
-            Our systems implement real-time estimation of emotional state for human-machine teaming. We model affect along continuous dimensions using models of actual users, learned in real time using multimodal inputs including voice, language, and physiological signals.
-        </p>
-        <p>
-          Effective collaboration between humans and machines requires that the machine adapt to the human's cognitive and emotional context. Our systems estimate affective state in real time and use it to modulate interaction, prioritize information, and adjust system behavior.
-        </p>
-      </div>
-    </div>
-
-    <!-- Theory -->
-    <div class="research-area">
-      <div class="research-image">
-        <img src="images/dmn-topology.jpg" alt="Topological analysis of cognitive state space">
-      </div>
-      <div class="research-text">
-        <h3>Theory</h3>
-        <h2>Geometric Cognition</h2>
-        <p>
-          At the core of our work are new theories and foundations built on topological and geometric approaches for interpretable cognitive architectures. Not language models. We use manifold analysis, category theory, and spectral decomposition to build systems whose internal representations can be inspected, understood, and verified.
-        </p>
-      </div>
-    </div>
-
-  </div>
+  <dialog aria-labelledby="caption">
+    <form method="dialog">
+      <a class="full-size" target="_blank" rel="noopener">Original image <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <button autofocus aria-label="Close image">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+      </button>
+    </form>
+    <img src="images/radar-dashboard.jpg" alt="">
+    <p id="caption"></p>
+  </dialog>
 
   <footer>
-    &copy; 2026 Symbiotic Architectures LLC &middot; <a href="mailto:eric@symbioticarc.com">Contact</a>
+    <small>© 2026 Symbiotic Architectures LLC</small>
+    <nav class="socials" aria-label="Social links">
+      <a href="https://symbioticarc.substack.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 1h18v2H3zm0 4h18v2H3zm0 4h18v14l-9-5-9 5z"/></svg>
+        Substack
+      </a>
+      <a href="https://www.linkedin.com/in/eric-davis-symbioticarc/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.2 9h3.3v10.6H4.2ZM5.85 3.8a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM10 9v10.6h3.3v-5.3c0-1.5.3-2.7 2-2.7s1.8 1.4 1.8 2.8v5.2h3.3v-5.9c0-2.9-.6-5-4-5-1.6 0-2.6.8-3.1 1.7V9Z"/></svg>
+        LinkedIn
+      </a>
+    </nav>
+    <a href="mailto:eric@symbioticarc.com">eric@symbioticarc.com <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
   </footer>
 </body>
 </html>

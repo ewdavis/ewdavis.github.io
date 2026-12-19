@@ -1,83 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — Symbiotic Arc</title>
-  <meta name="description" content="About Symbiotic Arc and founder Eric W. Davis, Ph.D.">
-  <link rel="icon" type="image/png" href="ArcLogo.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F8F7F4">
+  <title>About | Symbiotic Arc</title>
+  <meta name="description" content="About Symbiotic Arc, our research and advisory work, and founder Eric W. Davis, Ph.D.">
+  <link rel="icon" type="image/svg+xml" href="images/sa-symbol-light.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a href="index.html" class="nav-brand">
-        <img src="ArcLogo.png" alt="Symbiotic Arc">
-        <span>Symbiotic Arc</span>
-      </a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="about.html" class="active">About</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="index.html">
+      <img src="images/sa-short-light.svg" alt="Symbiotic Arc" width="945" height="285">
+    </a>
+    <nav aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="https://symbioticarc.substack.com">Essays <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      <a href="studio.html">Studio</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </header>
 
-  <div class="page page-narrow">
+  <main id="main">
+    <header class="intro">
+      <h1>About Symbiotic Arc</h1>
+      <p>Symbiotic Arc is a cognitive science and machine intelligence research laboratory in Washington, DC. We study how biological and artificial minds work and apply that research to perception, autonomy and human-machine collaboration.</p>
+    </header>
 
-    <div class="about-section">
-      <h1>About</h1>
-      <p>
-        Symbiotic Arc is a cognitive science and machine intelligence research laboratory based in Washington, DC. We study the architecture of minds, biological and artificial, and build systems grounded in that science. Our work spans perception, affect, geometric representation, and human-machine interaction and translates theory into systems that solve real problems.
-      </p>
-      <p>
-          We specialize in alternative foundational methods that enable sovereign, local, machine intelligence that provide trustworthy outcomes for their users.  Your data is priceless, and once given away to a big company, can never be private again.  Our architectures enable a new future with that privacy is paramount.
-      </p>
-    </div>
-
-    <div class="about-section">
-      <h2>Founder</h2>
-      <p>
-        Eric W. Davis, Ph.D., is a scientist and engineer specializing in machine intelligence, autonomous systems, and human-machine teaming. His research focuses on cognitive architectures that draw from neuroscience, dynamical systems theory, and geometric methods.
-      </p>
-      <p>
-        Eric has spent his career building systems at the intersection of biological and artificial intelligence. His work has spanned theory of mind, autonomous decision-making, sensor fusion, and the mathematical foundations of representation learning.
-      </p>
-      <p>
-        Professional background available on <a href="https://www.linkedin.com/in/eric-davis-symbioticarc/" target="_blank">LinkedIn</a>.
-      </p>
-    </div>
-
-    <div class="about-section">
-      <h2>Approach</h2>
-      <p>
-        We believe the path to trustworthy machine intelligence runs through the science of how minds actually work. Current approaches optimize statistical correlation yielding performance on narrow benchmarks. The problems that matter require systems that model causal structure, adapt to context, and produce outputs that can be formally verified.
-      </p>
-      <p>
-        Our research draws on multiple traditions: computational neuroscience, topological data analysis, operator theory, and geometric cognition.
-      </p>
-    </div>
-
-    <div class="about-section">
-      <h2>Consulting</h2>
-      <p>
-        We partner with organizations navigating hard problems in AI architecture, autonomy, human-machine teaming, and evaluation methodology. Engagements range from technical advisory and architecture review to embedded research partnerships.
-      </p>
-      <p>
-        If you are working on a problem where the standard approach has hit a wall, we would be excited to help you find solutions.
-      </p>
-      <div class="contact" style="text-align: left; margin-top: 1rem;">
-        <a href="mailto:eric@symbioticarc.com">eric@symbioticarc.com</a>
+    <section class="chapter" id="founder">
+      <div>
+        <p class="label">Founder and Principal</p>
+        <h2>Eric W. Davis, Ph.D.</h2>
       </div>
-    </div>
+      <div>
+        <p>Eric is a scientist and engineer specializing in machine intelligence, autonomous systems and human-machine teaming. His work on cognitive architectures draws on neuroscience, dynamical systems theory and geometry.</p>
+        <p>His research spans theory of mind, autonomous decision-making, sensor fusion and the mathematical foundations of representation learning.</p>
+        <a class="text-link" href="https://www.linkedin.com/in/eric-davis-symbioticarc/">Eric on LinkedIn <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+      </div>
+    </section>
 
-  </div>
+    <section class="chapter">
+      <h2>Our approach</h2>
+      <div>
+        <p>Who controls the data a system collects? Can someone review the evidence behind a decision? These questions guide our work on local machine intelligence. We design systems that can process sensitive information on the devices where people use them.</p>
+        <p>We draw on computational neuroscience, topological data analysis, operator theory and geometric cognition to model cause and effect, adapt to changing conditions and make a system’s reasoning easier to inspect.</p>
+        <a class="text-link" href="research.html">Explore our research <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a>
+      </div>
+    </section>
+
+    <section class="chapter" id="consulting">
+      <h2>Consulting</h2>
+      <div>
+        <p>We advise teams on AI architecture, autonomy, human-machine teaming and evaluation methods. Our work ranges from technical reviews of a proposed design to research partnerships embedded within a team.</p>
+        <div class="actions"><a class="button" href="mailto:eric@symbioticarc.com">Discuss a project <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></div>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    &copy; 2026 Symbiotic Architectures LLC &middot; <a href="mailto:eric@symbioticarc.com">Contact</a>
+    <small>© 2026 Symbiotic Architectures LLC</small>
+    <nav class="socials" aria-label="Social links">
+      <a href="https://symbioticarc.substack.com">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 1h18v2H3zm0 4h18v2H3zm0 4h18v14l-9-5-9 5z"/></svg>
+        Substack
+      </a>
+      <a href="https://www.linkedin.com/in/eric-davis-symbioticarc/">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.2 9h3.3v10.6H4.2ZM5.85 3.8a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM10 9v10.6h3.3v-5.3c0-1.5.3-2.7 2-2.7s1.8 1.4 1.8 2.8v5.2h3.3v-5.9c0-2.9-.6-5-4-5-1.6 0-2.6.8-3.1 1.7V9Z"/></svg>
+        LinkedIn
+      </a>
+    </nav>
+    <a href="mailto:eric@symbioticarc.com">eric@symbioticarc.com <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
   </footer>
 </body>
 </html>
